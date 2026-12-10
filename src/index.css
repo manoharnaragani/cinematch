@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: "Instrument Serif", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #08080b;
+    color: #f4f1ea;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-editorial {
+    font-family: var(--font-editorial);
+  }
+}
+
+/* Custom subtle scrollbars for horizontal carousels */
+.scrollbar-cinematic {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(229, 184, 105, 0.35) transparent;
+}
+
+.scrollbar-cinematic::-webkit-scrollbar {
+  height: 5px;
+}
+
+.scrollbar-cinematic::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-cinematic::-webkit-scrollbar-thumb {
+  background: rgba(229, 184, 105, 0.28);
+  border-radius: 9999px;
+}
+
+.scrollbar-cinematic::-webkit-scrollbar-thumb:hover {
+  background: rgba(229, 184, 105, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

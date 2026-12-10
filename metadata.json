@@ -1,0 +1,6 @@
+{
+  "name": "CineMatch",
+  "description": "Discover Your Next Favorite Movie. An AI-powered movie discovery and recommendation platform powered by Google Gemini and TMDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
